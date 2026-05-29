@@ -1,0 +1,645 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\controllers\\placecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\controllers\\placecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\viewmodels\\place\\updateplacevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\place\\updateplacevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\viewmodels\\city\\createcityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\city\\createcityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\viewmodels\\place\\createplacevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\place\\createplacevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:utilities\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\place\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\place\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\place\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\place\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\city\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\city\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\city\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\place\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\place\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:models\\place.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\viewmodels\\city\\updatecityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\viewmodels\\city\\updatecityvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:models\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:dal\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|c:\\users\\lale\\source\\repos\\homesimulation2\\migrations\\20260528163316_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6D5555D-DF3A-1635-2AC5-4ECBD2856A68}|HomeSimulation2.csproj|solutionrelative:migrations\\20260528163316_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:14:04.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:06:54.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAowFIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:03:38.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv08AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T10:29:52.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CityController.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\CityController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:01:37.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T16:39:35.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlaceController.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\PlaceController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\PlaceController.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Controllers\\PlaceController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\PlaceController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T21:04:18.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:11:37.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\Account\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeToolTip": "ViewModels\\Account\\RegisterVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:11:21.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UpdatePlaceVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\Place\\UpdatePlaceVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Place\\UpdatePlaceVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\Place\\UpdatePlaceVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Place\\UpdatePlaceVM.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:08:10.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreatePlaceVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\Place\\CreatePlaceVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\Place\\CreatePlaceVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\Place\\CreatePlaceVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\Place\\CreatePlaceVM.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:07:57.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T10:29:26.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FileUploadExtension.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Utilities\\FileUploadExtension.cs",
+              "RelativeDocumentMoniker": "Utilities\\FileUploadExtension.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Utilities\\FileUploadExtension.cs",
+              "RelativeToolTip": "Utilities\\FileUploadExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T21:07:47.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateCityVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\City\\CreateCityVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\City\\CreateCityVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\City\\CreateCityVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\City\\CreateCityVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:07:30.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwBUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:31:26.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T16:24:01.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Place\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Place\\Update.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T23:14:33.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Update.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\City\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Update.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\City\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:51:42.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\City\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvygAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:43:27.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\City\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\City\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T20:49:33.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Place\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Place\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T23:02:37.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Place\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Place\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Place\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T21:12:15.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAALMBAAAAAAAAAAAAAMEBAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T10:31:35.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Place.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\Place.cs",
+              "RelativeDocumentMoniker": "Models\\Place.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\Place.cs",
+              "RelativeToolTip": "Models\\Place.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:48:52.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T16:38:43.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T16:39:56.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAJgBAAAAAAAAAAAAAHAAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T16:41:14.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UpdateCityVM.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\City\\UpdateCityVM.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\ViewModels\\City\\UpdateCityVM.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\ViewModels\\City\\UpdateCityVM.cs",
+              "RelativeToolTip": "Areas\\Admin\\ViewModels\\City\\UpdateCityVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T20:07:43.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T16:38:28.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "City.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\City.cs",
+              "RelativeDocumentMoniker": "Models\\City.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\City.cs",
+              "RelativeToolTip": "Models\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:48:43.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T11:10:47.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20260528163316_Init.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Migrations\\20260528163316_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260528163316_Init.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Migrations\\20260528163316_Init.cs",
+              "RelativeToolTip": "Migrations\\20260528163316_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T16:33:16.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T11:07:29.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-28T10:28:53.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\DAL\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\DAL\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:32:01.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\AppUser.cs",
+              "RelativeToolTip": "Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:32:34.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\Lale\\source\\repos\\HomeSimulation2\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:30:36.266Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

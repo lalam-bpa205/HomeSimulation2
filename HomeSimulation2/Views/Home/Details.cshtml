@@ -1,0 +1,15 @@
+﻿@model Place
+<div>
+    <div>
+        <h2>@Model.Name</h2>
+    </div>
+    <div>
+        <p>@Model.FullAdress</p>
+    </div>
+    <div>
+        <p>@Model.City.Name</p>
+    </div>
+    <div>
+        <img height="200px" weight="200px" src="~/uploads/places/@Model.ImageUrl" />
+    </div>
+</div>

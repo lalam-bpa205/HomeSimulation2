@@ -1,0 +1,61 @@
+﻿@model List<Place>
+<div>
+    <a class="btn btn-primary" asp-controller="Place" asp-action="Create">Create</a>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">Id</th>
+                <th scope="col">Name</th>
+                <th scope="col">FullAdress</th>
+                <th scope="col">City</th>
+                <th scope="col">Image</th>
+                <th scope="col">Deleted Status</th>
+                <th colspan="2">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (Place place in Model)
+            {
+                <tr>
+                    <th scope="row">@place.Id</th>
+                    <td>@place.Name</td>
+                    <td>@place.FullAdress</td>
+                    <td>@place.City.Name</td>
+                    <td>
+                        <img weight="60px" height="60px" src="~/uploads/places/@place.ImageUrl"/>
+                    </td>
+
+                    <td>
+                        @if (!place.IsDeleted)
+                        {
+                            <span class="text-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="text-danger">Inactive</span>
+                        }
+                    </td>
+                    <td>
+                        @if (!place.IsDeleted)
+                        {
+                            <form asp-controller="Place" asp-action="Delete" asp-route-id="@place.Id">
+                                <button class="btn btn-danger">Delete</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <form asp-controller="Place" asp-action="Restore" asp-route-id="@place.Id">
+                                <button class="btn btn-success">Restore</button>
+                            </form>
+                        }
+                    </td>
+                    <td>
+                        <a asp-controller="Place" asp-action="Update" asp-route-id="@place.Id" class="btn btn-warning">Update</a>
+                    </td>
+                </tr>
+
+            }
+        </tbody>
+    </table>
+</div>
+

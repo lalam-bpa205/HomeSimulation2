@@ -1,0 +1,51 @@
+﻿@model List<City>
+<div>
+    <a class="btn btn-primary" asp-controller="City" asp-action="Create">Create</a>
+    <table class="table">
+        <thead>
+            <tr>
+                <th scope="col">Id</th>
+                <th scope="col">Name</th>
+                <th scope="col">Deleted Status</th>
+                <th colspan="2">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (City city in Model)
+            {
+                <tr>
+                    <th scope="row">@city.Id</th>
+                    <td>@city.Name</td>
+                    <td>
+                        @if (!city.IsDeleted)
+                        {
+                            <span class="text-success">Active</span>
+                        }
+                        else
+                        {
+                            <span class="text-danger">Inactive</span>
+                        }
+                    </td>
+                    <td>
+                        @if (!city.IsDeleted)
+                        {
+                            <form asp-controller="City" asp-action="Delete" asp-route-id="@city.Id">
+                                <button class="btn btn-danger">Delete</button>
+                            </form>
+                        }
+                        else
+                        {
+                            <form asp-controller="City" asp-action="Restore" asp-route-id="@city.Id">
+                                <button class="btn btn-success">Restore</button>
+                            </form>
+                        }
+                    </td>
+                    <td>
+                        <a asp-controller="City" asp-action="Update" asp-route-id="@city.Id" class="btn btn-warning">Update</a>
+                    </td>
+                </tr>
+
+            }
+        </tbody>
+    </table>
+</div>
